@@ -1,0 +1,2 @@
+# Batch 5: setup wizard (claims Home when the stock launcher is off)
+com.google.android.tungsten.setupwraith

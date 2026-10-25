@@ -1,0 +1,8 @@
+# Batch 1: TCL promo, demo and help
+com.tcl.messagebox
+com.tcl.esticker
+com.tcl.exhibit
+com.tcl.dashboard
+com.tcl.tv.tclhome_passive
+com.tcl.ocean.instructions
+com.tcl.repairguide

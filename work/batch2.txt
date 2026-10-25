@@ -1,0 +1,7 @@
+# Batch 2: telemetry, diagnostics, Android 14 ad services
+com.tcl.logkit
+com.google.android.feedback
+com.android.tv.feedbackconsent
+com.android.adservices.api
+com.android.ondevicepersonalization.services
+com.android.federatedcompute.services

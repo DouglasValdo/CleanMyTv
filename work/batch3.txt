@@ -1,0 +1,13 @@
+# Batch 3: TCL extras, TCL content, small Google leftovers
+com.tcl.hearaid
+com.tcl.t_solo
+com.tcl.magiconnectfree
+com.tcl.guard
+com.tcl.usercenter
+com.tcl.browser
+com.tcl.channelplus
+com.tcl.waterfall.overseas
+com.android.printspooler
+com.google.android.syncadapters.calendar
+com.google.android.onetimeinitializer
+com.google.android.apps.tv.dreamx

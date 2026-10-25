@@ -1,0 +1,4 @@
+# Batch 4: voice assistant (owner does not use it)
+com.tcl.smartalexa
+com.tcl.eva
+com.google.android.katniss

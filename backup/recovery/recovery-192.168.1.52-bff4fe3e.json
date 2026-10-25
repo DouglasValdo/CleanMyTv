@@ -1,0 +1,18 @@
+{
+  "created": "2026-10-25T16:26:55+0000",
+  "home": "com.google.android.apps.tv.launcherx/.home.HomeActivity",
+  "host": "192.168.1.52",
+  "list": "P:\\source\\CleanMyTV\\cleanyourtv\\work\\batch4.txt",
+  "packages": {
+    "com.google.android.apps.tv.launcherx": "enabled",
+    "com.google.android.katniss": "enabled",
+    "com.tcl.eva": "enabled",
+    "com.tcl.smartalexa": "enabled"
+  },
+  "settings": {
+    "animator_duration_scale": "null",
+    "transition_animation_scale": "1.0",
+    "window_animation_scale": "1.0"
+  },
+  "version": 1
+}
