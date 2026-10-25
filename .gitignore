@@ -21,3 +21,6 @@ traces/
 launcher/hs_err_pid*.log
 launcher/replay_pid*.log
 work/dumpsys-wifi.txt
+
+# private family pictures: never commit
+themes/family/
