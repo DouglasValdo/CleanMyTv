@@ -5,11 +5,12 @@ launcher/.gradle/
 launcher/build/
 launcher/app/build/
 launcher/local.properties
-# your own TV's dumps (serial, android_id, device names) stay local
-backup/
-# session screenshots and working notes (may show the Wi-Fi name or account avatar) stay local
+# backup/ (your TV's dumps) is tracked in this private repo so the TV can be restored
+# session screenshots (show the Wi-Fi name, serial and MAC) stay local
 shots/
-work/
+# work/ holds the restore and build scripts and notes; the downloaded Android SDK and zips stay out
+work/android-sdk/
+work/dl-cmdtools/
 # Perfetto traces from tools/trace.py: large, and they hold the TV's process list
 traces/
 .DS_Store
